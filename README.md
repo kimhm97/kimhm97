@@ -1,11 +1,11 @@
 
 <div align="center">
 
-# HYEMIN KIM
+# Hyemin Kim
 
 ### Security Automation Developer
 
-**Cybersecurity · Artificial Intelligence · Data Science**
+Python · Cybersecurity · Data Science
 
 </div>
 
@@ -13,68 +13,67 @@
 
 ## About Me
 
-- Python-based Security Automation Developer
-- Experience in SOAR playbook development and REST API integration
-- Experience in AI training data processing
-- Interested in AI-driven cybersecurity and data science
+Python developer with experience in security automation,
+API integration, and data processing.
 
-## Professional Experience
+Interested in software engineering, cybersecurity,
+and artificial intelligence.
 
-### Security Automation Developer | ITSIN
-
-- Security automation workflow development
-- SIEM and SOAR integration
-- Firewall blocking automation
-- IP reputation and threat intelligence processing
-- Security event collection and data processing
-
-## Technical Skills
+## Tech Stack
 
 ### Programming & Database
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 
-### Data Science
+### Data Analysis & Machine Learning
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
-### Cybersecurity & Development
+### Development & Security
 
-![FortiSOAR](https://img.shields.io/badge/FortiSOAR-EE3124?style=for-the-badge)
-![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=flat-square)
+![FortiSOAR](https://img.shields.io/badge/FortiSOAR-EE3124?style=flat-square)
+
+## Development Experience
+
+- Python-based Security Automation
+- REST API Integration
+- SOAR Playbook Development
+- Security Event Processing
+- Data Collection and Processing
+- AI Training Data Processing
 
 ## Certifications
 
-| Certification | Status |
-|---|---|
-| 정보처리기사 | Certified |
-| ADsP | Certified |
-| SQLD | Certified |
+- 정보처리기사
+- ADsP (Advanced Data Analytics Semi-Professional)
+- SQLD (SQL Developer)
 
-## Research Interests
+## Technical Interests
 
-- AI for Cybersecurity
-- Security Anomaly Detection
-- Cyber Threat Risk Prediction
-- Security Data Analytics
-- Intelligent Security Automation
+- Software Engineering
+- Cybersecurity
+- Security Automation
+- Artificial Intelligence
+- Data Science
 
 ## Currently Learning
 
-- Information Security
+- Python & Computer Science
+- Network and Information Security
 - Probability and Statistics
-- Linear Algebra
 - Machine Learning
 - Technical English
 
-## Featured Projects
+## Personal Projects
 
 | Project | Description |
-|---|---|
+| :--- | :--- |
 | [Titanic Project](https://github.com/kimhm97/titanic-project) | Machine Learning Classification |
 | [Text Summarizer](https://github.com/kimhm97/Transformers_Text_Summarizer) | Korean News Text Summarization |
 | [News Sentiment Crawler](https://github.com/kimhm97/news-rss-sentiment-crawler) | Data Collection and Sentiment Analysis |
@@ -82,12 +81,4 @@
 
 ## Technical Blog
 
-[![Tistory](https://img.shields.io/badge/Technical_Blog-000000?style=for-the-badge&logo=tistory&logoColor=white)](https://97dream-come-true.tistory.com)
-
----
-
-<div align="center">
-
-**Cybersecurity × AI × Data Science**
-
-</div>
+[![Tistory](https://img.shields.io/badge/Tistory-000000?style=flat-square&logo=tistory&logoColor=white)](https://97dream-come-true.tistory.com)
